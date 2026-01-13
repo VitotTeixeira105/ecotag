@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcoTag - Official WebSite - Educacional Natur Turisme</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Fonte Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body class="bg-white text-gray-800">
+
+    <!-- HEADER -->
+    <header id="main-header" data-aos="fade-down"
+        class="bg-[var(--verde)] text-white fixed w-full z-50 shadow-lg transition-all duration-500 ease-in-out py-8">
+        <div class="max-w-7xl mx-auto flex justify-between items-center px-6 transition-all duration-500 ease-in-out">
+            <h1 id="logo-text" class="text-4xl font-bold tracking-wide transition-all duration-500 ease-in-out">EcoTag
+            </h1>
+            <nav>
+                <ul class="hidden md:flex space-x-10 text-lg transition-all duration-500 ease-in-out">
+                    <li><a href="#home" class="hover:text-lime-200 transition">Home</a></li>
+                    <li><a href="#sobre" class="hover:text-lime-200 transition">Sobre</a></li>
+                    <li><a href="#contacto" class="hover:text-lime-200 transition">Contacto</a></li>
+                    <li><a href="login-premium.html" class="hover:text-lime-200 transition">Premium</a></li>
+                </ul>
+                <button id="menu-btn" class="md:hidden focus:outline-none">
+                    <svg class="w-9 h-9" fill="none" stroke="white" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <div id="mobile-menu">
+        <button id="close-menu">&times;</button>
+        <a href="#home" class="block hover:text-lime-300 transition">Home</a>
+        <a href="#sobre" class="block hover:text-lime-300 transition">Sobre</a>
+        <a href="#contacto" class="block hover:text-lime-300 transition">Contacto</a>
+        <a href="login-premium.html" class="block hover:text-lime-300 transition">Premium</a>
+    </div>
+
+
+    <!-- HERO -->
+    <section id="home" class="w-full h-screen relative overflow-hidden flex items-center justify-center">
+        <img id="hero-image" src="assets/imgs/f7faf396-1a2e-42b6-9790-69d81e1d7593.png" alt="EcoTag Natureza"
+            class="w-full h-full object-cover transition-all duration-[1200ms] ease-in-out">
+        <div id="hero-overlay"
+            class="absolute inset-0 bg-black/0 flex items-center justify-center opacity-0 transition-all duration-[1200ms] ease-in-out">
+            <div class="max-w-7xl mx-auto px-6 w-full">
+                <h2
+                    class="text-white text-3xl sm:text-5xl md:text-6xl font-bold text-center md:text-left drop-shadow-lg">
+                    Conecte-se à natureza — descubra o <span class="text-lime-300">EcoTag</span></h2>
+            </div>
+        </div>
+        <button id="scroll-down"
+            class="absolute bottom-32 left-1/2 transform -translate-x-1/2 focus:outline-none cursor-pointer">
+            <svg class="w-10 h-10 text-white animate-bounceSlow opacity-80" fill="none" stroke="currentColor"
+                stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+        </button>
+    </section>
+
+    <!-- INTRO -->
+    <section id="intro" class="min-h-screen bg-white flex items-center">
+        <div class="max-w-7xl mx-auto px-6 w-full flex flex-col md:flex-row items-center justify-between gap-16 pt-24">
+            <div data-aos="zoom-in-up"
+                class="w-[350px] h-[350px] sm:w-[450px] sm:h-[450px] md:w-[550px] md:h-[550px] rounded-2xl overflow-hidden shadow-xl flex-shrink-0">
+                <img src="assets/imgs/f2eeb19c-14ee-4aee-b5e1-520f790352ae.png" alt="EcoTag Natureza"
+                    class="w-full h-full object-cover">
+            </div>
+            <div data-aos="zoom-in-up"
+                class="max-w-lg text-center md:text-left flex flex-col justify-center items-center md:items-start">
+                <h2
+                    class="text-4xl sm:text-5xl md:text-6xl lg:text-8xl font-black text-[var(--castanho)] mb-6 leading-tight tracking-tight animate-float">
+                    Bem-vindo ao <span class="text-[var(--verde)]">EcoTag</span></h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECÇÃO SOBRE -->
+    <section id="sobre" class="max-w-7xl mx-auto py-24 px-6 space-y-24">
+        <!-- Projeto -->
+        <div class="md:flex items-center gap-20">
+            <div class="flex justify-center md:justify-start w-full md:w-1/2">
+                <img data-aos="zoom-in-up" src="assets/imgs/ef1d9bfa-2f61-4092-9811-cd86b0fe46cd.png"
+                    alt="Projeto EcoTag" class="w-[100%] md:w-[100%] lg:w-[95%] rounded-2xl shadow-lg object-contain">
+            </div>
+            <div data-aos="fade-left" class="md:w-1/2 mt-8 md:mt-0">
+                <h3 class="text-5xl md:text-6xl font-extrabold text-[var(--castanho)] mb-6 tracking-tight">Projeto</h3>
+                <p class="leading-relaxed text-xl font-medium">O Ecotag é um projeto inovador que combina
+                    sustentabilidade, tecnologia e educação ambiental. O principal objetivo é promover a preservação e
+                    valorização das árvores através da instalação de etiquetas informativas (ecotags) que permitem ao
+                    utilizador aceder, por meio de um código QR, a informações detalhadas sobre cada espécie. Além do
+                    conteúdo informativo, o projeto inclui uma vertente lúdica com jogos didáticos que estimulam a
+                    aprendizagem sobre o meio ambiente. Na versão premium, os utilizadores podem ainda participar em
+                    trilhas ecológicas, conquistando recompensas ao completarem percursos e desafios sustentáveis.</p>
+            </div>
+        </div>
+
+        <!-- Missão -->
+        <div class="md:flex items-center gap-20 flex-row-reverse">
+            <div class="flex justify-center md:justify-start w-full md:w-1/2">
+                <img src="assets/imgs/1e993ee1-5d02-4669-84fe-76428c7e9cce.png" alt="Missão"
+                    class="w-[100%] md:w-[100%] lg:w-[95%] rounded-2xl shadow-lg object-contain">
+            </div>
+            <div class="md:w-1/2 mt-8 md:mt-0">
+                <h3 class="text-5xl md:text-6xl font-extrabold text-[var(--castanho)] mb-6 tracking-tight">Missão</h3>
+                <p class="leading-relaxed text-xl font-medium">Promover a educação ambiental e a consciencialização
+                    ecológica através de ferramentas tecnológicas acessíveis e interativas, incentivando a preservação
+                    das árvores e o respeito pelo meio ambiente.</p>
+            </div>
+        </div>
+
+        <!-- Visão -->
+        <div class="md:flex items-center gap-20">
+            <div class="flex justify-center md:justify-start w-full md:w-1/2">
+                <img src="assets/imgs/5e724cc9-55fa-4bef-9258-854e727d5d4e.png" alt="Visão"
+                    class="w-[100%] md:w-[100%] lg:w-[95%] rounded-2xl shadow-lg object-contain">
+            </div>
+            <div class="md:w-1/2 mt-8 md:mt-0">
+                <h3 class="text-5xl md:text-6xl font-extrabold text-[var(--castanho)] mb-6 tracking-tight">Visão</h3>
+                <p class="leading-relaxed text-xl font-medium">Ser uma referência nacional em projetos de
+                    sustentabilidade e inovação ambiental, contribuindo para uma sociedade mais consciente, informada e
+                    comprometida com a proteção da natureza.</p>
+            </div>
+        </div>
+
+        <!-- Valores -->
+        <div class="md:flex items-center gap-20 flex-row-reverse">
+            <div class="flex justify-center md:justify-start w-full md:w-1/2">
+                <img src="assets/imgs/5434c5e3-0da1-4c80-9dfc-d9639a4ccd42.png" alt="Valores"
+                    class="w-[100%] md:w-[100%] lg:w-[95%] rounded-2xl shadow-lg object-contain">
+            </div>
+            <div class="md:w-1/2 mt-8 md:mt-0">
+                <h3 class="text-5xl md:text-6xl font-extrabold text-[var(--castanho)] mb-6 tracking-tight">Valores</h3>
+                <ul class="list-disc pl-6 space-y-3 text-xl font-medium">
+                    <li><strong>Sustentabilidade</strong> — compromisso com práticas que respeitam e preservam o meio
+                        ambiente.</li>
+                    <li><strong>Educação ambiental</strong> — promoção do conhecimento ambiental de forma interativa e
+                        acessível.</li>
+                    <li><strong>Inovação</strong> — integração da tecnologia em soluções ecológicas e pedagógicas.</li>
+                    <li><strong>Colaboração</strong> — trabalho em equipa e envolvimento da comunidade na proteção da
+                        natureza.</li>
+                    <li><strong>Responsabilidade</strong> — incentivo ao comportamento ético e ecológico em todas as
+                        ações.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- JOGO: Sopa de letras -->
+    <section id="jogo" class="max-w-7xl mx-auto py-20 px-6">
+        <h3 class="text-5xl md:text-6xl font-extrabold text-[var(--castanho)] mb-6 tracking-tight">Aprende de Forma
+            Didática</h3>
+        <br><br>
+        <div class="bg-white rounded-2xl shadow-xl p-4 lg:p-3">
+
+            <div class="md:flex md:items-center md:justify-between mb-6">
+                <div>
+                    <h3 class="text-4xl font-extrabold text-[var(--castanho)]">Sopa de letras — Árvores</h3>
+                    <p class="text-base text-gray-600 mt-2">
+                        Clica numa letra e depois noutra. O jogo desenha o caminho entre elas; se for palavra, risca na
+                        lista, caso contrário desmarca.
+                    </p>
+                </div>
+                <div class="mt-4 md:mt-0 controls">
+                    <button id="new-puzzle" class="bg-[var(--verde)] text-white px-4 py-2 rounded-full shadow">
+                        Novo puzzle
+                    </button>
+                    <button id="show-solution" class="bg-[var(--castanho)] text-white px-4 py-2 rounded-full shadow">
+                        Mostrar solução
+                    </button>
+                </div>
+            </div>
+
+            <div class="md:flex md:gap-8">
+                <div class="wordsearch-wrap flex-1">
+                    <div id="grid-container">
+                        <div id="grid"></div>
+                    </div>
+                </div>
+
+                <aside class="md:w-72 mt-6 md:mt-0">
+                    <h4 class="text-2xl font-semibold text-[var(--verde)] mb-4">Palavras</h4>
+                    <ul id="word-list" class="list-disc pl-6 space-y-2 text-lg text-[var(--castanho)]"></ul>
+                </aside>
+            </div>
+
+            <div class="mt-6 text-sm text-gray-500">
+                Dica: clica numa letra e depois noutra — o caminho será calculado automaticamente. Só são válidas linhas
+                retas (horizontal, vertical ou diagonal).
+            </div>
+        </div>
+
+        <!-- POPUP DE ÁRVORE DESCOBERTA -->
+        <div id="tree-popup" class="fixed inset-0 bg-black bg-opacity-50 hidden justify-center items-center z-50">
+            <div class="bg-white rounded-2xl shadow-2xl max-w-md w-full p-6 text-center relative">
+                <button id="close-popup"
+                    class="absolute top-3 right-3 text-gray-500 hover:text-gray-700 text-xl">&times;</button>
+                <img id="tree-img" src="" alt="Imagem da árvore"
+                    class="w-40 h-40 object-cover mx-auto rounded-full mb-4 shadow-md">
+                <h3 id="tree-name" class="text-2xl font-bold text-[var(--castanho)] mb-2"></h3>
+                <p id="tree-desc" class="text-gray-600 text-sm mb-4"></p>
+                <a id="tree-link" href="#" target="_blank"
+                    class="bg-[var(--verde)] text-white px-4 py-2 rounded-full shadow hover:bg-green-700 transition">
+                    Saber mais
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ECOQUIZ MENSAL -->
+    <section id="ecoquiz" class="bg-white py-24 px-6">
+        <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-5xl md:text-6xl font-extrabold text-[var(--castanho)] mb-6 tracking-tight">
+                🌿 EcoQuiz Mensal
+            </h2>
+            <p class="text-lg text-gray-700 max-w-3xl mx-auto mb-12">
+                Testa os teus conhecimentos sobre <span
+                    class="text-[var(--verde)] font-semibold">sustentabilidade</span>,
+                <span class="text-[var(--verde)] font-semibold">reciclagem</span> e
+                <span class="text-[var(--verde)] font-semibold">biodiversidade</span>!<br>
+                O EcoQuiz muda as perguntas a cada <strong>3 semanas</strong> — volta sempre para aprender mais!
+            </p>
+
+            <!-- QUIZ CONTAINER -->
+            <div id="quiz-container"
+                class="bg-[var(--castanho)]/10 rounded-3xl shadow-2xl p-8 md:p-12 max-w-3xl mx-auto text-left">
+                <div id="quiz-question" class="text-2xl font-bold text-[var(--castanho)] mb-6"></div>
+                <div id="quiz-options" class="space-y-4"></div>
+                <button id="next-question"
+                    class="hidden mt-8 bg-[var(--verde)] text-white font-semibold px-8 py-3 rounded-full shadow hover:scale-105 transition-transform duration-300">
+                    Próxima pergunta
+                </button>
+                <div id="quiz-result" class="mt-10 text-center text-2xl font-semibold text-[var(--castanho)] hidden">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+   <!-- CONTACTO CENTRALIZADO COM IMAGEM À ESQUERDA (desktop) -->
+<section id="contacto" class="bg-gradient-to-b from-white to-[var(--castanho)] py-24 px-6">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-center gap-12 min-h-[400px]">
+
+        <!-- IMAGEM (apenas desktop) -->
+        <div class="hidden md:block md:w-1/2">
+            <img src="assets/imgs/bfb162e6-52af-46d9-877d-d0a70e3f6104.png" alt="Contacto" class="w-full h-auto rounded-2xl shadow-lg">
+        </div>
+
+        <!-- INFORMAÇÃO DE CONTACTO CENTRALIZADA -->
+        <div class="md:w-1/2 text-[var(--castanho)] text-center flex flex-col justify-center items-center space-y-6">
+            <h2 class="text-5xl md:text-6xl font-extrabold mb-4">Contacta-nos</h2>
+            
+            <p class="text-lg">
+                <strong>Email:</strong> 
+                <a href="mailto:franciscacarvalheira1@gmail.com" class="underline hover:text-[var(--verde)]">
+                    franciscacarvalheira1@gmail.com
+                </a>
+            </p>
+            
+            <p class="text-lg">
+                <strong>Telefone:</strong> 
+                <a href="tel:+351910751015" class="underline hover:text-[var(--verde)]">
+                    +351 910 751 015
+                </a>
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+    <!-- CONTACTO 
+    <section id="contacto" class="bg-gradient-to-b from-white to-[var(--castanho)] py-24 px-6">
+        <div class="max-w-6xl mx-auto text-center text-[var(--castanho)]">
+            <!-- Título 
+            <h2 class="text-5xl md:text-6xl font-extrabold mb-8">Contacta-nos</h2>
+
+            <!-- Formulário 
+            <form id="contact-form"
+                class="bg-[var(--verde)]/90 text-[var(--castanho)] rounded-2xl shadow-2xl p-10 md:p-16 max-w-3xl mx-auto space-y-6">
+
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="nome" class="block text-lg font-medium mb-2"><b>Nome</b></label>
+                        <input type="text" id="nome" name="nome" required
+                            class="w-full px-4 py-3 rounded-xl text-[var(--castanho)] focus:outline-none focus:ring-4 focus:ring-[var(--castanho)] transition"
+                            placeholder="O teu nome" />
+                    </div>
+                    <div>
+                        <label for="email" class="block text-lg font-medium mb-2"><b>Email</b></label>
+                        <input type="email" id="email" name="email" required
+                            class="w-full px-4 py-3 rounded-xl text-[var(--castanho)] focus:outline-none focus:ring-4 focus:ring-[var(--castanho)] transition"
+                            placeholder="O teu email" />
+                    </div>
+                </div>
+
+                <div>
+                    <label for="assunto" class="block text-lg font-medium mb-2"><b>Assunto</b></label>
+                    <input type="text" id="assunto" name="assunto"
+                        class="w-full px-4 py-3 rounded-xl text-[var(--castanho)] focus:outline-none focus:ring-4 focus:ring-[var(--castanho)] transition"
+                        placeholder="Ex: Parceria, Dúvida, Sugestão..." />
+                </div>
+
+                <div>
+                    <label for="mensagem" class="block text-lg font-medium mb-2"><b>Mensagem</b></label>
+                    <textarea id="mensagem" name="mensagem" rows="6" required
+                        class="w-full px-4 py-3 rounded-xl text-[var(--castanho)] focus:outline-none focus:ring-4 focus:ring-[var(--castanho)] transition"
+                        placeholder="Escreve a tua mensagem..."></textarea>
+                </div>
+
+                <button type="submit"
+                    class="bg-[var(--castanho)] text-white font-semibold text-lg px-10 py-3 rounded-full shadow-lg hover:bg-opacity-90 hover:scale-105 transition-transform duration-300">
+                    Enviar mensagem
+                </button>
+            </form>
+        </div>
+    </section>-->
+
+    <!-- FOOTER -->
+    <footer class="bg-[var(--castanho)] text-white py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center md:items-start gap-12">
+
+                <div class="text-center md:text-left space-y-3 max-w-sm">
+                    <h3 class="text-3xl font-bold text-lime-300">EcoTag</h3>
+                    <p class="text-lg leading-relaxed">
+                        Conecte-se à natureza e descubra um novo modo de preservar o meio ambiente através da tecnologia
+                        e da educação ambiental.
+                    </p>
+                </div>
+
+                <div class="text-center md:text-left space-y-3">
+                    <h4 class="text-2xl font-semibold text-lime-200">Links úteis</h4>
+                    <ul class="space-y-2 text-lg">
+                        <li><a href="../../index.html" class="hover:text-lime-300 transition">Home</a></li>
+                        <li><a href="../../index.html" class="hover:text-lime-300 transition">Sobre</a></li>
+                        <li><a href="../../index.html" class="hover:text-lime-300 transition">Contacto</a></li>
+                        <li><a href="../../login-premium.html" class="hover:text-lime-300 transition">Premium</a></li>
+                        <li><a href="../../termos.html" class="hover:text-lime-300 transition">Termos & Condições</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="text-center md:text-left space-y-3">
+                    <h4 class="text-2xl font-semibold text-lime-200">Redes sociais</h4>
+                    <div class="flex justify-center md:justify-start space-x-6 text-lg">
+                        <a href="#" class="hover:text-lime-300 transition">Facebook</a>
+                        <a href="#" class="hover:text-lime-300 transition">Instagram</a>
+                        <a href="#" class="hover:text-lime-300 transition">LinkedIn</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center space-y-2 mt-10">
+                <p class="text-lg">&copy; 2025 <strong>EcoTag</strong>. Todos os direitos reservados.</p>
+                <p class="text-base text-white/80">
+                    Website desenvolvido por
+                    <a href="https://vitorteixeira-vinein.netlify.app" target="_blank"
+                        class="text-lime-300 hover:underline font-medium">
+                        Vitor Teixeira
+                    </a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/header.js"></script>
+    <script src="assets/js/hero.js"></script>
+    <script src="assets/js/wordsearch.js"></script>
+    <script src="assets/js/ecoquiz.js"></script>
+    <script src="assets/js/contact.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

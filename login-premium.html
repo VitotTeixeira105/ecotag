@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Premium - EcoTag - Official WebSite - Educacional Natur Turisme</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonte Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body class="bg-white text-gray-800">
+
+  <!-- HEADER -->
+  <header id="main-header" data-aos="fade-down"
+    class="bg-[var(--verde)] text-white fixed w-full z-50 shadow-lg transition-all duration-500 ease-in-out py-8">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-6 transition-all duration-500 ease-in-out">
+      <h1 id="logo-text" class="text-4xl font-bold tracking-wide transition-all duration-500 ease-in-out">EcoTag
+      </h1>
+      <nav>
+        <ul class="hidden md:flex space-x-10 text-lg transition-all duration-500 ease-in-out">
+          <li><a href="#home" class="hover:text-lime-200 transition">Home</a></li>
+          <li><a href="#sobre" class="hover:text-lime-200 transition">Sobre</a></li>
+          <li><a href="#contacto" class="hover:text-lime-200 transition">Contacto</a></li>
+          <li><a href="login-premium.html" class="hover:text-lime-200 transition">Premium</a></li>
+        </ul>
+        <button id="menu-btn" class="md:hidden focus:outline-none">
+          <svg class="w-9 h-9" fill="none" stroke="white" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div id="mobile-menu">
+    <button id="close-menu">&times;</button>
+    <a href="#home" class="block hover:text-lime-300 transition">Home</a>
+    <a href="#sobre" class="block hover:text-lime-300 transition">Sobre</a>
+    <a href="#contacto" class="block hover:text-lime-300 transition">Contacto</a>
+    <a href="#premium" class="block hover:text-lime-300 transition">Premium</a>
+  </div>
+
+
+ <!-- HERO -->
+<section id="home" class="w-full h-screen relative overflow-hidden flex items-center justify-center">
+
+  <!-- Imagem de fundo -->
+  <img id="hero-image"
+       src="https://images.pexels.com/photos/1365425/pexels-photo-1365425.jpeg?cs=srgb&dl=pexels-sanmane-1365425.jpg&fm=jpg"
+       alt="EcoTag Natureza"
+       class="absolute inset-0 w-full h-full object-cover">
+
+  <!-- Overlay escuro -->
+  <div class="absolute inset-0 bg-black/50"></div>
+
+  <!-- Botão -->
+  <div class="relative z-10 flex items-center justify-center">
+   <a href="premium.html"
+   class="relative text-white font-bold
+          px-6 sm:px-10 md:px-14
+          py-5 sm:py-6
+          text-lg sm:text-xl md:text-2xl
+          max-w-[90vw] text-center
+          bg-black/40 backdrop-blur-sm
+          overflow-hidden group">
+
+
+      Aceder ao <em>Premium</em> - Demo
+
+      <!-- Top -->
+      <span class="absolute top-0 left-0 h-[3px] w-0 bg-white
+                   transition-all duration-500 group-hover:w-full"></span>
+
+      <!-- Bottom -->
+      <span class="absolute bottom-0 right-0 h-[3px] w-0 bg-white
+                   transition-all duration-500 group-hover:w-full"></span>
+
+      <!-- Left -->
+      <span class="absolute bottom-0 left-0 w-[3px] h-0 bg-white
+                   transition-all duration-500 group-hover:h-full"></span>
+
+      <!-- Right -->
+      <span class="absolute top-0 right-0 w-[3px] h-0 bg-white
+                   transition-all duration-500 group-hover:h-full"></span>
+    </a>
+  </div>
+
+</section>
+
+
+
+
+
+
+<!-- FOOTER FIXO COMPLETAMENTE TRANSPARENTE -->
+<footer class="fixed bottom-0 w-full z-50 py-4 text-white">
+  <div
+    class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center text-sm space-y-2 md:space-y-0">
+
+    <!-- Nome do site -->
+    <span class="font-bold">EcoTag</span>
+
+    <!-- Links principais -->
+    <div class="flex space-x-4">
+      <a href="../../index.html" class="hover:text-lime-300 transition">Termos & Condições</a>
+      <a href="../../index.html" class="hover:text-lime-300 transition">Empresa</a>
+    </div>
+
+    <!-- Desenvolvedor -->
+    <span>
+      Desenvolvido por
+      <a href="https://vitorteixeira-vinein.netlify.app" target="_blank"
+         class="hover:text-lime-300 underline font-medium">
+        Vitor Teixeira
+      </a>
+    </span>
+
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="assets/js/header.js"></script>
+  <script src="assets/js/hero.js"></script>
+  <script src="assets/js/wordsearch.js"></script>
+  <script src="assets/js/ecoquiz.js"></script>
+  <script src="assets/js/contact.js"></script>
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
